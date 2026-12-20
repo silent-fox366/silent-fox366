@@ -1,18 +1,15 @@
 Hi, I'm Robert. I study computer science and mathematics at Westfield State University.
 
-My research interests lie in machine learning systems, particularly how to train diffusion models more efficiently. I want to explore two ways to reduce training costs.
-
-- **Algorithmic efficiency** — Design training algorithms that reach the same model quality with fewer floating-point operations (FLOPs).
-- **Hardware optimization** — Improve training throughput on GPUs and other compute accelerators by optimizing memory access and parallel execution.
-
 ### Right now
+I'm learning Python from the ground up and writing small programs of my own. After that I'll work up to training neural networks in PyTorch, and later to C++ and CUDA.
 
-I'm learning Python and PyTorch to build and train diffusion models. Next, I plan to learn C++ and CUDA so I can write and benchmark GPU kernels.
+### What I want to study
+I'm interested in machine learning systems, and in one question in particular: how can training a diffusion model be made cheaper? I want to study two sides of it.
+
+- **Algorithmic efficiency:** reaching comparable model quality with fewer floating-point operations (FLOPs).
+- **Hardware efficiency:** getting more training throughput out of GPUs and other accelerators through better memory access and parallel execution.
 
 ### Where I'm headed
-
 I plan to earn a master's degree and then a PhD. My long-term goal is to make training state-of-the-art AI models affordable for individuals and independent researchers.
 
-### Where to find my work
-
-I aim to share all the AI code I write and the models I train, including projects outside my main research interests. Whenever possible, I'll publish the code and model weights together on [GitHub](https://github.com/silent-fox366?tab=repositories). If the model weights are too large for GitHub, I'll host them on [Hugging Face](https://huggingface.co/silent-fox366) and link to them from the project's README.
+Code I write will go here, with a license in each repository. Larger model files will go on [Hugging Face](https://huggingface.co/silent-fox366).
